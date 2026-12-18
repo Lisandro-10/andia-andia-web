@@ -4,6 +4,7 @@ import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import './globals.css'
 import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import { FloatingWhatsApp } from '@/components/ui/FloatingWhatsApp'
 import { MotionProvider } from '@/components/providers/MotionProvider'
 import { absoluteUrl, ORGANIZATION_ID, SITE_URL } from '@/lib/site'
@@ -193,6 +194,7 @@ export default function RootLayout({
           <Header />
           <main>{children}</main>
           <Analytics />
+          <SpeedInsights />
           <Footer />
           <FloatingWhatsApp
             phoneNumber="5492615371582"
